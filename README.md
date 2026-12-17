@@ -1,10 +1,9 @@
-# A copy of github:
-https://code.usgs.gov/lcmap/research/Harmonic-Adaptive-Penalty-Operator-HAPO-
-
 # This is the source code of HAPO regression method for harnomic analysis
+Zhou, Q., Zhu, Z., Xian, G. and Li, C., 2022. A novel regression method for harmonic analysis of time series. ISPRS Journal of Photogrammetry and Remote Sensing, 185, pp.48-61.
+
 HAPO introduced a new penalty function to minimize unnecessary fluctuations in the harmonic regression model, reducing the over-fitting issue in time series (https://doi.org/10.1016/j.isprsjprs.2022.01.006). 
 
-Zhou, Q., Zhu, Z., Xian, G. and Li, C., 2022. A novel regression method for harmonic analysis of time series. ISPRS Journal of Photogrammetry and Remote Sensing, 185, pp.48-61.
+2026-12-16:  Improved efficiency using ChatGPT.
 
 ![alt text](https://github.com/zhouqiang06/Harmonic-Adaptive-Penalty-Operator-HAPO-/blob/main/Graphical_abstract.png?raw=true)
 
