@@ -1,32 +1,42 @@
-# This is the source code of HAPO regression method for harnomic analysis
-Zhou, Q., Zhu, Z., Xian, G. and Li, C., 2022. A novel regression method for harmonic analysis of time series. ISPRS Journal of Photogrammetry and Remote Sensing, 185, pp.48-61.
+# HAPO: Harmonic Adaptive Penalty Operator
 
-HAPO introduced a new penalty function to minimize unnecessary fluctuations in the harmonic regression model, reducing the over-fitting issue in time series (https://doi.org/10.1016/j.isprsjprs.2022.01.006). 
+Source code for the **Harmonic Adaptive Penalty Operator (HAPO)** regression method for time-series harmonic analysis.
 
-2026-12-16:  Improved efficiency using ChatGPT.
+**Reference:**  
+Zhou, Q., Zhu, Z., Xian, G., & Li, C. (2022). A novel regression method for harmonic analysis of time series. *ISPRS Journal of Photogrammetry and Remote Sensing*, 185, 48–61. https://doi.org/10.1016/j.isprsjprs.2022.01.006
 
-![alt text](https://github.com/zhouqiang06/Harmonic-Adaptive-Penalty-Operator-HAPO-/blob/main/Graphical_abstract.png?raw=true)
+## Overview
 
-The figure demonstrates the different regression models derived from the four methods for a Landsat NIR surface reflectance time series with a large gap between March and August, in which HAPO is the only method that is not impacted by this data gap (∼ 4 months) (HAPO: Harmonic Adaptive Penalty Operator; LASSO: least absolute shrinkage and selection operator; OLS: ordinary least squares; and Ridge: Ridge regression). The observation data are acquired from Landsat Analysis Ready Data (ARD) products (https://earthexplorer.usgs.gov/). The location is grassland near Montgomery, Alabama, USA (Latitude: 32.408041°, Longitude −86.272600°).
+HAPO introduces a new penalty function designed to suppress unnecessary fluctuations in harmonic regression models and reduce overfitting in time-series analysis.
 
+### Updates
+* **2026-12-16:** Improved code efficiency (assisted by ChatGPT).
 
-# Install
-## System requirements
-It's highly recommended to do all your development & testing in anaconda virtual environment.
+### Graphical Abstract
 
-* python3-dev
+![Comparison of HAPO, LASSO, OLS, and Ridge harmonic regression models on a Landsat NIR time series with a data gap](https://github.com/zhouqiang06/Harmonic-Adaptive-Penalty-Operator-HAPO-/blob/main/Graphical_abstract.png?raw=true)
 
-* python-virtualenv
+This figure compares harmonic regression models from four methods—**HAPO** (Harmonic Adaptive Penalty Operator), **LASSO** (least absolute shrinkage and selection operator), **OLS** (ordinary least squares), and **Ridge** (Ridge regression)—on a Landsat near-infrared (NIR) surface reflectance time series containing a ~4-month data gap between March and August. HAPO remains unaffected by the gap compared to the other methods.
 
-Required modules
+* **Data source:** [USGS EarthExplorer](https://earthexplorer.usgs.gov/) — Landsat Analysis Ready Data (ARD)
+* **Study site:** Grassland near Montgomery, Alabama, USA (`32.408041° N, -86.272600° E`)
 
-* numpy>=1.18.1
+## Installation
 
-* scikit-learn>=0.22.1
+Using an [Anaconda](https://www.anaconda.com/) virtual environment is strongly recommended for development and testing.
 
-* scipy>=1.4.1
+### System Requirements
+* `python3-dev`
+* `python-virtualenv`
 
-# Usage
+### Python Dependencies
+* `numpy >= 1.18.1`
+* `scikit-learn >= 0.22.1`
+* `scipy >= 1.4.1`
 
-Please run the test.py to get the following plot
-![alt text](https://github.com/zhouqiang06/Harmonic-Adaptive-Penalty-Operator-HAPO-/blob/main/tests/test_plot.png?raw=true)
+## Usage
+
+Run `test.py` to reproduce the example output below:
+
+```bash
+python test.py
